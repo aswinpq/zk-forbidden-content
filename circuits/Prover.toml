@@ -1,0 +1,3 @@
+priv_forbidden_list = ["", "", "", "", "", "", "", "", "", ""]
+priv_messages = ["", "", "", "", ""]
+pub_policy_commitment = ""

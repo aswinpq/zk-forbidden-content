@@ -1,0 +1,7 @@
+[package]
+name = "forbidden_content"
+type = "bin"
+authors = ["Admin"]
+compiler_version = ">=0.33.0"
+
+[dependencies]
